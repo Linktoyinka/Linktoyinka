@@ -1,43 +1,64 @@
+# 👋 Hi, I'm Abdullahi Afolabi  
 
+🚀 **Software Engineer | Frontend & Aspiring Full Stack Developer**  
+📧 **afolabi2401@gmail.com**  
+🌐 [LinkedIn](https://linkedin.com/in/afolabi-abdullahi)  
 
+---
 
+## 🧠 About Me  
+I’m a **highly versatile software engineer** with a strong background in **React**, **Next.js**, and **UI/UX-driven web development**. I’m currently expanding my skills into **full-stack engineering** — diving into backend technologies, databases, and scalable architectures.  
 
-<h1 align="center">Hi 👋, I'm Afolabi</h1>
+My passion lies in building **high-performance, user-centered web applications**, optimizing for both **speed and experience**, and mentoring upcoming developers to write clean, maintainable code.  
 
-<h3 align="center">I am a versatile professional with a deep passion for front-end development and a talent for making technical topics accessible to all. With a background in crafting seamless user experiences, I bring meticulous attention to detail to every project. As a technical writer, I honed the art of simplifying complex concepts, making my work a bridge between technology and the layperson.</h3>
+---
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=linktoyinka&label=Profile%20views&color=000000&style=flat" alt="linktoyinka" /> </p>
+## 💼 Experience Highlights  
+- **Front-End Engineer @ Ehizua Hub (Contract)**  
+  Spearheading multi-role e-commerce platform development, improving engagement and site speed through optimization and reusable UI components.  
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=linktoyinka" alt="linktoyinka" /></a> </p>
+- **Development Lead @ Ojutu Solutions (UK)**  
+  Led full-cycle projects with React, Next.js & WordPress. Established coding standards, CI/CD pipelines, and improved deployment efficiency by 28%.  
 
-<p align="left"> <a href="https://twitter.com/linktoyinka" target="blank"><img src="https://img.shields.io/twitter/follow/linktoyinka?logo=twitter&style=for-the-badge" alt="linktoyinka" /></a> </p>
+- **Freelance Developer @ SuperSwft**  
+  Delivered fast, responsive websites and web apps — increasing client conversions by over 50%.  
 
-- 🌱 I’m currently learning **ReactJS**
+---
 
-- 👨‍💻 All of my projects are available at [https://afolabi.me](https://afolabi.me)
+## 🛠️ Tech Stack  
 
-- 💬 Ask me about **Frontend Development**
+**Frontend:** React.js • Next.js • JavaScript (ES6+) • Tailwind CSS • Bootstrap • SASS • WordPress  
+**Backend (Learning):** Node.js • Express.js • MongoDB • PostgreSQL • REST APIs  
+**Tools & Practices:** Git • GitHub • Bitbucket • CI/CD • Google Analytics • SEO/SEM • Figma to Code  
+**Soft Skills:** Leadership • Collaboration • Agile (Scrum, Kanban) • Mentorship  
 
-- 📫 How to reach me **hi@afolabi.me**
+---
 
-<h3 align="left">Connect with me:</h3>
+## 🎓 Certifications  
+- **Meta Frontend Developer Professional** – Coursera  
+- **Frontend Development Bootcamp** – Ingressive x Zuri Inc.  
+- **Google Analytics & SEO Certifications** – Grow with Google  
 
-<p align="left">
+---
 
-<a href="https://twitter.com/linktoyinka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="linktoyinka" height="30" width="40" /></a>
+## 🌟 Featured Projects  
+- 🛍️ **E-Commerce Multi-Role Platform** – React + Next.js + Tailwind (Performance-first design)  
+- 🎓 **E-Learning Management System** – Multi-role web app for parents, students, and teachers  
+- 🌐 **Ibadan Tech Expo 2023 Website** – Volunteer-built official event website  
 
-<a href="https://linkedin.com/in/afolabi-abdullahi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="afolabi-abdullahi" height="30" width="40" /></a>
+---
 
-<a href="https://instagram.com/linktoyinka1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="linktoyinka1" height="30" width="40" /></a>
+## 💬 Let’s Connect  
+I’m always open to collaborating on meaningful projects or discussing ideas in **frontend, full-stack, and scalable product development**.  
 
-</p>
+📩 **Reach me at:** [afolabi2401@gmail.com](mailto:afolabi2401@gmail.com)  
+🔗 **LinkedIn:** [linkedin.com/in/afolabi-abdullahi](https://linkedin.com/in/afolabi-abdullahi)  
 
-<h3 align="left">Languages and Tools:</h3>
+---
 
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+## ⚡ Fun Fact  
+When I’m not coding, I’m likely improving UI flows, mentoring junior devs, or experimenting with design-to-code tools that make development faster and smarter.  
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=linktoyinka&show_icons=true&locale=en&layout=compact" alt="linktoyinka" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=linktoyinka&show_icons=true&locale=en" alt="linktoyinka" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=linktoyinka&" alt="linktoyinka" /></p>
+<!-- Optional: Add GitHub stats section -->
