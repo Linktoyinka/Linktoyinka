@@ -1,40 +1,42 @@
 # 👋 Hi, I'm Abdullahi Afolabi  
 
-🚀 **Software Engineer | Frontend & Aspiring Full Stack Developer**  
+🚀 **Software Engineer | Frontend Developer | Full-Stack Engineer (JavaScript)**  
 📧 **afolabi2401@gmail.com**  
-🌐 [LinkedIn](https://linkedin.com/in/afolabi-abdullahi)  
 
 ---
 
 ## 🧠 About Me  
-I’m a **highly versatile software engineer** with a strong background in **React**, **Next.js**, and **UI/UX-driven web development**. I’m currently expanding my skills into **full-stack engineering** — diving into backend technologies, databases, and scalable architectures.  
+I’m a **results-driven software engineer** passionate about building scalable, data-driven, and user-centered web applications.  
+My core expertise spans **React, Next.js, Node.js, and Python**, with strong interests in **AI-powered solutions** and **intelligent system design**.  
 
-My passion lies in building **high-performance, user-centered web applications**, optimizing for both **speed and experience**, and mentoring upcoming developers to write clean, maintainable code.  
-
----
-
-## 💼 Experience Highlights  
-- **Front-End Engineer @ Ehizua Hub (Contract)**  
-  Spearheading multi-role e-commerce platform development, improving engagement and site speed through optimization and reusable UI components.  
-
-- **Development Lead @ Ojutu Solutions (UK)**  
-  Led full-cycle projects with React, Next.js & WordPress. Established coding standards, CI/CD pipelines, and improved deployment efficiency by 28%.  
-
-- **Freelance Developer @ SuperSwft**  
-  Delivered fast, responsive websites and web apps — increasing client conversions by over 50%.  
+I focus on developing **high-performance applications** that balance aesthetics, usability, and efficiency — combining technical precision with a strong product mindset. I also enjoy mentoring developers and collaborating on innovative, future-ready products.  
 
 ---
 
 ## 🛠️ Tech Stack  
 
-**Frontend:** React.js • Next.js • JavaScript (ES6+) • Tailwind CSS • Bootstrap • SASS • WordPress  
-**Backend (Learning):** Node.js • Express.js • MongoDB • PostgreSQL • REST APIs  
-**Tools & Practices:** Git • GitHub • Bitbucket • CI/CD • Google Analytics • SEO/SEM • Figma to Code  
-**Soft Skills:** Leadership • Collaboration • Agile (Scrum, Kanban) • Mentorship  
+**Frontend:**  
+React.js • Next.js • JavaScript (ES6+) • TypeScript • Tailwind CSS • SASS • Redux Toolkit • Zustand • WordPress  
+
+**Backend & Databases:**  
+Node.js • Express.js • Python • Flask • MongoDB • PostgreSQL • Firebase • REST APIs • Prisma ORM  
+
+**Data & Analytics:**  
+Pandas • NumPy • Matplotlib • Scikit-learn • TensorFlow (Intro) • Excel Automation • Data Visualization  
+
+**Tools & Practices:**  
+Git • GitHub • Bitbucket • Docker • CI/CD (GitHub Actions) • Vercel • Netlify • Google Analytics • SEO Optimization • Figma to Code • Postman • Jest • VS Code  
+
+**Soft Skills:**  
+Technical Leadership • Collaboration • Agile (Scrum & Kanban) • Mentorship • Product Thinking • Problem Solving  
 
 ---
 
-## 🎓 Certifications  
+## 🎓 Certifications & Professional Development  
+
+- **AI: Ethics, Risk and Compliance** – IT Masters, Charles Sturt University
+- **PMP Certification Masterclass** – IT Masters, Charles Sturt University
+- **Machine Learning and Advanced AI Techniques** – Alison 
 - **Meta Frontend Developer Professional** – Coursera  
 - **Frontend Development Bootcamp** – Ingressive x Zuri Inc.  
 - **Google Analytics & SEO Certifications** – Grow with Google  
@@ -42,23 +44,19 @@ My passion lies in building **high-performance, user-centered web applications**
 ---
 
 ## 🌟 Featured Projects  
-- 🛍️ **E-Commerce Multi-Role Platform** – React + Next.js + Tailwind (Performance-first design)  
-- 🎓 **E-Learning Management System** – Multi-role web app for parents, students, and teachers  
-- 🌐 **Ibadan Tech Expo 2023 Website** – Volunteer-built official event website  
+- 🛍️ **E-Commerce Multi-Role Platform** – React + Next.js + Tailwind + Node  
+- 🎓 **E-Learning Management System** – Role-based web app for schools (students, parents, admins)  
+- 📊 **Product Sales Analysis with Python** – Data cleaning, visualization, and trend analysis project  
+- 🌐 **Ibadan Tech Expo 2023 Website** – Official volunteer-built event website  
 
 ---
 
 ## 💬 Let’s Connect  
-I’m always open to collaborating on meaningful projects or discussing ideas in **frontend, full-stack, and scalable product development**.  
+I’m open to collaborating on **AI-driven solutions, web applications, and scalable full-stack systems** that make a real-world impact.  
 
-📩 **Reach me at:** [afolabi2401@gmail.com](mailto:afolabi2401@gmail.com)  
-🔗 **LinkedIn:** [linkedin.com/in/afolabi-abdullahi](https://linkedin.com/in/afolabi-abdullahi)  
+📩 **Email:** [afolabi2401@gmail.com](mailto:afolabi2401@gmail.com)  
 
 ---
 
 ## ⚡ Fun Fact  
-When I’m not coding, I’m likely improving UI flows, mentoring junior devs, or experimenting with design-to-code tools that make development faster and smarter.  
-
----
-
-<!-- Optional: Add GitHub stats section -->
+When I’m not coding, I’m exploring AI applications, refining UI flows, or experimenting with ways to blend **data science and web engineering** for smarter digital experiences.  
