@@ -35,10 +35,6 @@ A platform that helps students find and apply to fully funded master's and PhD p
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Linktoyinka&theme=github" alt="Top languages by repo" />
 </p>
 
-<p>
-  <img src="https://streak-stats.demolab.com/?user=Linktoyinka&theme=default&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
 ---
 
 ## 🛠️ Tech Stack  
