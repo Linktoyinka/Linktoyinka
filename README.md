@@ -40,19 +40,22 @@ A platform that helps students find and apply to fully funded master's and PhD p
 ## 🛠️ Tech Stack  
 
 **Frontend:**  
-React.js • Next.js • JavaScript (ES6+) • TypeScript • Tailwind CSS • SASS • Redux Toolkit • Zustand • WordPress  
+React • Next.js • TypeScript • JavaScript • Vue 3 (Pinia) • Redux Toolkit • TanStack Query • Tailwind CSS • Sass  
 
-**Backend & Databases:**  
-Node.js • Express.js • Python • Flask • MongoDB • PostgreSQL • Firebase • REST APIs • Prisma ORM  
+**Backend & Data:**  
+Node.js • Express • PostgreSQL (Supabase) • MongoDB (Mongoose) • Prisma • REST APIs • Stripe  
 
-**Data & Analytics:**  
-Pandas • NumPy • Matplotlib • Scikit-learn • TensorFlow (Intro) • Excel Automation • Data Visualization  
+**WordPress:**  
+Custom themes and plugins (PHP) • Gutenberg blocks • WooCommerce  
 
-**Tools & Practices:**  
-Git • GitHub • Bitbucket • Docker • CI/CD (GitHub Actions) • Vercel • Netlify • Google Analytics • SEO Optimization • Figma to Code • Postman • Jest • VS Code  
+**Testing & Quality:**  
+Playwright • Jest • Vitest • Accessibility (WCAG, axe) • Web performance (Core Web Vitals, PageSpeed)  
 
-**Soft Skills:**  
-Technical Leadership • Collaboration • Agile (Scrum & Kanban) • Mentorship • Product Thinking • Problem Solving  
+**Tools:**  
+Git • GitHub Actions • Docker • Vercel • Figma • Claude Code  
+
+**Also:**  
+Python for data analysis (Pandas, NumPy, Matplotlib)  
 
 ---
 
