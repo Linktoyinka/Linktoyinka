@@ -11,6 +11,34 @@ My core expertise spans **React, Next.js, Node.js, and Python**, with strong int
 
 I focus on developing **high-performance applications** that balance aesthetics, usability, and efficiency — combining technical precision with a strong product mindset. I also enjoy mentoring developers and collaborating on innovative, future-ready products.  
 
+🌐 **Portfolio:** [afolabi.digipeng.com](https://afolabi.digipeng.com/)
+
+---
+
+## 🔭 Currently Building: [PaidGrad](https://paidgrad.com)  
+A platform that helps students find and apply to fully funded master's and PhD programs. I'm the sole engineer, from the database up.
+
+- **Stack:** Next.js, React and TypeScript in a monorepo, on Postgres (Supabase), with Stripe billing and Resend email  
+- **Data pipeline:** program pages are imported, discovered, monitored, extracted and then sent to a human review queue before anything goes live  
+- **AI where it earns its place:** a model handles discovery and extraction only; monitoring uses page fingerprints, so unchanged pages cost nothing  
+- **Cost control:** every AI call is logged with tokens and cost, with budgets on top  
+- **Security in the database:** row-level security on every table, paid features checked on the server, and a staff console with five roles and two-factor sign-in  
+
+*Pre-launch; the code is private.*
+
+---
+
+## 📊 GitHub Stats  
+
+<p>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Linktoyinka&theme=github" alt="Afolabi's GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Linktoyinka&theme=github" alt="Top languages by repo" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=Linktoyinka&theme=default&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
 ---
 
 ## 🛠️ Tech Stack  
